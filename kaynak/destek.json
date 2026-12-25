@@ -1,0 +1,519 @@
+{
+ "en": {
+  "dil": "English",
+  "ui": [
+   "Support",
+   "Privacy policy",
+   "Contact",
+   "Coming soon to the App Store and Google Play",
+   "Home",
+   "Legal",
+   "Please include your device model, system version and a short description of the problem."
+  ],
+  "cevrimdisi": "Bot matches, the campaign, scenarios and endless mode all work without internet.",
+  "yeni": [
+   "New in 0.2.18",
+   [
+    "A daily reward that grows over seven days",
+    "The coins you earn are saved the moment a match ends",
+    "Twelve languages and sharper text on iPhone"
+   ]
+  ],
+  "sss": [
+   [
+    "How do I play?",
+    "Drag from your region to another one to send troops. Pick how many to send at the bottom: 25%, 50% or 100%. Double-tap one of your regions to select them all."
+   ],
+   [
+    "Can I play without internet?",
+    "Yes. Matches against bots, the campaign, scenarios and endless mode work offline. The iPhone and iPad version has no online matches; all of it works offline."
+   ],
+   [
+    "Is my progress saved?",
+    "On iPhone and iPad it is stored on your device; deleting the game deletes it and we cannot recover it. On Android you can move it to another device: open Profile, copy your account code and use \"Sign In With Code\" on the new device. Keep the code private; it works like a password."
+   ],
+   [
+    "How do I change the language or vibration?",
+    "Both are in Settings, the gear button on the home screen."
+   ],
+   [
+    "How do I delete my data?",
+    "On Android, open Profile in the game and choose \"Delete My Data\". For everything else see section 7 of the {privacy policy}."
+   ]
+  ]
+ },
+ "tr": {
+  "dil": "Türkçe",
+  "ui": [
+   "Destek",
+   "Gizlilik politikası",
+   "İletişim",
+   "Yakında App Store ve Google Play'de",
+   "Ana sayfa",
+   "Yasal",
+   "Cihaz modelini, sistem sürümünü ve sorunun kısa tarifini ekle."
+  ],
+  "cevrimdisi": "Botlara karşı maç, kampanya, senaryolar ve sonsuz mod internetsiz çalışır.",
+  "yeni": [
+   "0.2.18’de neler var?",
+   [
+    "Yedi gün boyunca büyüyen günlük ödül",
+    "Kazandığın altın, maç bittiği an kaydedilir",
+    "On iki dil ve iPhone’da daha net yazı"
+   ]
+  ],
+  "sss": [
+   [
+    "Nasıl oynarım?",
+    "Asker göndermek için kendi bölgenden başka bir bölgeye sürükle. Ne kadarının gideceğini alttan seç: %25, %50 ya da %100. Kendi bölgene çift dokunursan bütün bölgelerin seçilir."
+   ],
+   [
+    "İnternetsiz oynayabilir miyim?",
+    "Evet. Botlara karşı maç, kampanya, senaryolar ve sonsuz mod internetsiz çalışır. iPhone ve iPad sürümünde çevrimiçi maç yoktur; tamamı internetsiz çalışır."
+   ],
+   [
+    "İlerlemem kaydediliyor mu?",
+    "iPhone ve iPad'de ilerlemen cihazında durur; oyunu silersen o da silinir ve geri getiremeyiz. Android'de başka cihaza taşıyabilirsin: Profil'i aç, hesap kodunu kopyala, yeni cihazda \"Kod ile Giriş Yap\"ı kullan. Kodu kimseyle paylaşma, parola gibidir."
+   ],
+   [
+    "Dili ya da titreşimi nasıl değiştiririm?",
+    "İkisi de Ayarlar'dadır; ana ekrandaki dişli düğmesine dokun."
+   ],
+   [
+    "Verilerimi nasıl silerim?",
+    "Android'de oyunda Profil'i aç ve \"Verilerimi Sil\"i seç. Ötesi için {gizlilik politikasının} 7. bölümüne bak."
+   ]
+  ]
+ },
+ "de": {
+  "dil": "Deutsch",
+  "ui": [
+   "Hilfe",
+   "Datenschutz",
+   "Kontakt",
+   "Bald im App Store und bei Google Play",
+   "Startseite",
+   "Rechtliches",
+   "Nenne bitte dein Gerätemodell, die Systemversion und beschreibe das Problem kurz."
+  ],
+  "cevrimdisi": "Matches gegen Bots, Kampagne, Szenarien und Endlosmodus funktionieren ohne Internet.",
+  "yeni": [
+   "Neu in 0.2.18",
+   [
+    "Eine tägliche Belohnung, die über sieben Tage wächst",
+    "Verdiente Münzen werden gespeichert, sobald das Match endet",
+    "Zwölf Sprachen und schärfere Schrift auf dem iPhone"
+   ]
+  ],
+  "sss": [
+   [
+    "Wie spiele ich?",
+    "Zieh von deinem Gebiet zu einem anderen, um Truppen zu schicken. Unten wählst du, wie viele gehen: 25 %, 50 % oder 100 %. Tippe doppelt auf eines deiner Gebiete, um alle auszuwählen."
+   ],
+   [
+    "Kann ich ohne Internet spielen?",
+    "Ja. Matches gegen Bots, Kampagne, Szenarien und Endlosmodus funktionieren offline. Die Version für iPhone und iPad hat keine Online-Matches; dort läuft alles offline."
+   ],
+   [
+    "Wird mein Fortschritt gespeichert?",
+    "Auf iPhone und iPad liegt er auf deinem Gerät; löschst du das Spiel, ist er weg und wir können ihn nicht wiederherstellen. Auf Android kannst du ihn mitnehmen: Öffne „Profil“, kopiere deinen Kontocode und nutze auf dem neuen Gerät „Mit Code anmelden“. Gib den Code nicht weiter, er wirkt wie ein Passwort."
+   ],
+   [
+    "Wie ändere ich Sprache oder Vibration?",
+    "Beides findest du in den Optionen, über das Zahnrad auf dem Startbildschirm."
+   ],
+   [
+    "Wie lösche ich meine Daten?",
+    "Öffne auf Android im Spiel „Profil“ und wähle „Meine Daten löschen“. Alles Weitere steht in Abschnitt 7 der {Datenschutzerklärung (Englisch)}."
+   ]
+  ]
+ },
+ "fr": {
+  "dil": "Français",
+  "ui": [
+   "Aide",
+   "Confidentialité",
+   "Contact",
+   "Bientôt sur l’App Store et Google Play",
+   "Accueil",
+   "Mentions légales",
+   "Indique le modèle de ton appareil, la version du système et une courte description du problème."
+  ],
+  "cevrimdisi": "Parties contre des bots, campagne, scénarios et mode sans fin fonctionnent sans internet.",
+  "yeni": [
+   "Nouveautés de la 0.2.18",
+   [
+    "Une récompense du jour qui grandit pendant sept jours",
+    "Les pièces gagnées sont enregistrées dès la fin de la partie",
+    "Douze langues et un texte plus net sur iPhone"
+   ]
+  ],
+  "sss": [
+   [
+    "Comment jouer ?",
+    "Glisse de ta région vers une autre pour envoyer des soldats. Choisis combien en envoyer en bas : 25 %, 50 % ou 100 %. Touche deux fois une de tes régions pour les sélectionner toutes."
+   ],
+   [
+    "Puis-je jouer sans internet ?",
+    "Oui. Les parties contre des bots, la campagne, les scénarios et le mode sans fin fonctionnent hors ligne. La version iPhone et iPad n’a pas de parties en ligne ; tout y fonctionne hors ligne."
+   ],
+   [
+    "Ma progression est-elle enregistrée ?",
+    "Sur iPhone et iPad, elle reste sur ton appareil ; si tu supprimes le jeu, elle disparaît et nous ne pouvons pas la récupérer. Sur Android, tu peux la transférer : ouvre « Profil », copie le code du compte et utilise « Connexion par code » sur le nouvel appareil. Garde ce code pour toi, il fonctionne comme un mot de passe."
+   ],
+   [
+    "Comment changer la langue ou la vibration ?",
+    "Les deux se trouvent dans les Paramètres, la roue dentée de l’écran d’accueil."
+   ],
+   [
+    "Comment supprimer mes données ?",
+    "Sur Android, ouvre « Profil » dans le jeu et choisis « Effacer mes données ». Pour le reste, vois la section 7 de la {politique de confidentialité (en anglais)}."
+   ]
+  ]
+ },
+ "es": {
+  "dil": "Español",
+  "ui": [
+   "Ayuda",
+   "Privacidad",
+   "Contacto",
+   "Próximamente en App Store y Google Play",
+   "Inicio",
+   "Legal",
+   "Indica el modelo del dispositivo, la versión del sistema y una breve descripción del problema."
+  ],
+  "cevrimdisi": "Las partidas contra bots, la campaña, los escenarios y el modo infinito funcionan sin internet.",
+  "yeni": [
+   "Novedades de la 0.2.18",
+   [
+    "Una recompensa diaria que crece durante siete días",
+    "Las monedas ganadas se guardan en cuanto termina la partida",
+    "Doce idiomas y texto más nítido en iPhone"
+   ]
+  ],
+  "sss": [
+   [
+    "¿Cómo se juega?",
+    "Arrastra de tu región a otra para enviar tropas. Elige cuántas envías abajo: 25%, 50% o 100%. Toca dos veces una de tus regiones para seleccionarlas todas."
+   ],
+   [
+    "¿Puedo jugar sin internet?",
+    "Sí. Las partidas contra bots, la campaña, los escenarios y el modo infinito funcionan sin conexión. La versión de iPhone y iPad no tiene partidas en línea; todo funciona sin conexión."
+   ],
+   [
+    "¿Se guarda mi progreso?",
+    "En iPhone y iPad se guarda en tu dispositivo; si borras el juego, se pierde y no podemos recuperarlo. En Android puedes pasarlo a otro dispositivo: abre «Perfil», copia tu código de cuenta y usa «Entrar con código» en el dispositivo nuevo. No compartas el código: funciona como una contraseña."
+   ],
+   [
+    "¿Cómo cambio el idioma o la vibración?",
+    "Ambos están en Ajustes, el botón del engranaje de la pantalla de inicio."
+   ],
+   [
+    "¿Cómo borro mis datos?",
+    "En Android, abre «Perfil» en el juego y elige «Borrar mis datos». Para lo demás, consulta la sección 7 de la {política de privacidad (en inglés)}."
+   ]
+  ]
+ },
+ "pt": {
+  "dil": "Português",
+  "lang": "pt-BR",
+  "ui": [
+   "Ajuda",
+   "Privacidade",
+   "Contato",
+   "Em breve na App Store e no Google Play",
+   "Início",
+   "Informações legais",
+   "Informe o modelo do aparelho, a versão do sistema e uma breve descrição do problema."
+  ],
+  "cevrimdisi": "Partidas contra bots, campanha, cenários e modo infinito funcionam sem internet.",
+  "yeni": [
+   "Novidades da 0.2.18",
+   [
+    "Uma recompensa diária que cresce por sete dias",
+    "As moedas ganhas são salvas assim que a partida termina",
+    "Doze idiomas e texto mais nítido no iPhone"
+   ]
+  ],
+  "sss": [
+   [
+    "Como se joga?",
+    "Arraste da sua região para outra para enviar tropas. Escolha quantas enviar embaixo: 25%, 50% ou 100%. Toque duas vezes em uma das suas regiões para selecionar todas."
+   ],
+   [
+    "Posso jogar sem internet?",
+    "Sim. Partidas contra bots, campanha, cenários e modo infinito funcionam offline. A versão para iPhone e iPad não tem partidas online; tudo funciona offline."
+   ],
+   [
+    "Meu progresso fica salvo?",
+    "No iPhone e no iPad, ele fica no seu aparelho; se você apagar o jogo, ele se perde e não conseguimos recuperá-lo. No Android, dá para levá-lo a outro aparelho: abra \"Perfil\", copie o código da conta e use \"Entrar com código\" no aparelho novo. Não compartilhe o código; ele funciona como uma senha."
+   ],
+   [
+    "Como mudo o idioma ou a vibração?",
+    "Os dois ficam em Ajustes, o botão de engrenagem da tela inicial."
+   ],
+   [
+    "Como excluo meus dados?",
+    "No Android, abra \"Perfil\" no jogo e escolha \"Excluir meus dados\". Para o restante, veja a seção 7 da {política de privacidade (em inglês)}."
+   ]
+  ]
+ },
+ "it": {
+  "dil": "Italiano",
+  "ui": [
+   "Assistenza",
+   "Privacy",
+   "Contatti",
+   "Presto su App Store e Google Play",
+   "Home",
+   "Note legali",
+   "Indica il modello del dispositivo, la versione del sistema e una breve descrizione del problema."
+  ],
+  "cevrimdisi": "Partite contro i bot, campagna, scenari e modalità senza fine funzionano senza internet.",
+  "yeni": [
+   "Novità della 0.2.18",
+   [
+    "Una ricompensa giornaliera che cresce per sette giorni",
+    "Le monete guadagnate vengono salvate appena finisce la partita",
+    "Dodici lingue e testo più nitido su iPhone"
+   ]
+  ],
+  "sss": [
+   [
+    "Come si gioca?",
+    "Trascina da una tua regione a un’altra per inviare soldati. In basso scegli quanti inviarne: 25%, 50% o 100%. Tocca due volte una tua regione per selezionarle tutte."
+   ],
+   [
+    "Posso giocare senza internet?",
+    "Sì. Le partite contro i bot, la campagna, gli scenari e la modalità senza fine funzionano offline. La versione per iPhone e iPad non ha partite online: funziona tutto offline."
+   ],
+   [
+    "I miei progressi vengono salvati?",
+    "Su iPhone e iPad restano sul tuo dispositivo; se elimini il gioco vanno persi e non possiamo recuperarli. Su Android puoi trasferirli: apri «Profilo», copia il codice account e usa «Accedi con il codice» sul nuovo dispositivo. Non condividere il codice: funziona come una password."
+   ],
+   [
+    "Come cambio la lingua o la vibrazione?",
+    "Trovi entrambe nelle Impostazioni, con il pulsante a ingranaggio nella schermata iniziale."
+   ],
+   [
+    "Come elimino i miei dati?",
+    "Su Android apri «Profilo» nel gioco e scegli «Elimina i miei dati». Per il resto consulta la sezione 7 dell’{informativa sulla privacy (in inglese)}."
+   ]
+  ]
+ },
+ "ru": {
+  "dil": "Русский",
+  "ui": [
+   "Поддержка",
+   "Конфиденциальность",
+   "Связь",
+   "Скоро в App Store и Google Play",
+   "Главная",
+   "Правовая информация",
+   "Укажи модель устройства, версию системы и кратко опиши проблему."
+  ],
+  "cevrimdisi": "Матчи с ботами, кампания, сценарии и бесконечный режим работают без интернета.",
+  "yeni": [
+   "Что нового в 0.2.18",
+   [
+    "Ежедневная награда, которая растёт семь дней",
+    "Заработанные монеты сохраняются сразу после матча",
+    "Двенадцать языков и более чёткий текст на iPhone"
+   ]
+  ],
+  "sss": [
+   [
+    "Как играть?",
+    "Проведи от своего региона к другому, чтобы отправить солдат. Внизу выбери, сколько отправить: 25%, 50% или 100%. Дважды нажми на свой регион, чтобы выбрать все сразу."
+   ],
+   [
+    "Можно ли играть без интернета?",
+    "Да. Матчи с ботами, кампания, сценарии и бесконечный режим работают офлайн. В версии для iPhone и iPad нет онлайн-матчей: всё работает офлайн."
+   ],
+   [
+    "Сохраняется ли мой прогресс?",
+    "На iPhone и iPad он хранится на устройстве; если удалить игру, он пропадёт, и мы не сможем его вернуть. На Android его можно перенести: открой «Профиль», скопируй код аккаунта и на новом устройстве выбери «Войти по коду». Никому не показывай код: он работает как пароль."
+   ],
+   [
+    "Как изменить язык или вибрацию?",
+    "И то и другое — в настройках: кнопка с шестерёнкой на главном экране."
+   ],
+   [
+    "Как удалить мои данные?",
+    "На Android открой в игре «Профиль» и выбери «Удалить мои данные». Об остальном читай в разделе 7 {политики конфиденциальности (на английском)}."
+   ]
+  ]
+ },
+ "pl": {
+  "dil": "Polski",
+  "ui": [
+   "Pomoc",
+   "Prywatność",
+   "Kontakt",
+   "Wkrótce w App Store i Google Play",
+   "Strona główna",
+   "Informacje prawne",
+   "Podaj model urządzenia, wersję systemu i krótki opis problemu."
+  ],
+  "cevrimdisi": "Mecze z botami, kampania, scenariusze i tryb bez końca działają bez internetu.",
+  "yeni": [
+   "Nowości w 0.2.18",
+   [
+    "Codzienna nagroda, która rośnie przez siedem dni",
+    "Zdobyte monety zapisują się od razu po meczu",
+    "Dwanaście języków i ostrzejszy tekst na iPhonie"
+   ]
+  ],
+  "sss": [
+   [
+    "Jak grać?",
+    "Przeciągnij ze swojego regionu do innego, aby wysłać żołnierzy. Na dole wybierz, ilu wysłać: 25%, 50% lub 100%. Stuknij dwukrotnie swój region, aby zaznaczyć wszystkie."
+   ],
+   [
+    "Czy mogę grać bez internetu?",
+    "Tak. Mecze z botami, kampania, scenariusze i tryb bez końca działają offline. Wersja na iPhone’a i iPada nie ma meczów online; wszystko działa offline."
+   ],
+   [
+    "Czy mój postęp jest zapisywany?",
+    "Na iPhonie i iPadzie jest zapisany na urządzeniu; usunięcie gry go kasuje i nie możemy go odzyskać. Na Androidzie możesz go przenieść: otwórz „Profil”, skopiuj kod konta i na nowym urządzeniu użyj opcji „Zaloguj się kodem”. Nie udostępniaj kodu, działa jak hasło."
+   ],
+   [
+    "Jak zmienić język lub wibracje?",
+    "Jedno i drugie znajdziesz w Ustawieniach, pod przyciskiem z kołem zębatym na ekranie głównym."
+   ],
+   [
+    "Jak usunąć moje dane?",
+    "Na Androidzie otwórz w grze „Profil” i wybierz „Usuń moje dane”. W pozostałych sprawach zajrzyj do punktu 7 {polityki prywatności (po angielsku)}."
+   ]
+  ]
+ },
+ "id": {
+  "dil": "Bahasa Indonesia",
+  "ui": [
+   "Bantuan",
+   "Privasi",
+   "Kontak",
+   "Segera hadir di App Store dan Google Play",
+   "Beranda",
+   "Informasi hukum",
+   "Sertakan model perangkat, versi sistem, dan penjelasan singkat masalahnya."
+  ],
+  "cevrimdisi": "Laga melawan bot, kampanye, skenario, dan mode tanpa akhir bisa dimainkan tanpa internet.",
+  "yeni": [
+   "Yang baru di 0.2.18",
+   [
+    "Hadiah harian yang membesar selama tujuh hari",
+    "Koin yang kamu dapat langsung tersimpan begitu laga selesai",
+    "Dua belas bahasa dan teks yang lebih tajam di iPhone"
+   ]
+  ],
+  "sss": [
+   [
+    "Bagaimana cara bermain?",
+    "Seret dari wilayahmu ke wilayah lain untuk mengirim pasukan. Pilih jumlahnya di bawah: 25%, 50%, atau 100%. Ketuk dua kali salah satu wilayahmu untuk memilih semuanya."
+   ],
+   [
+    "Bisakah bermain tanpa internet?",
+    "Bisa. Laga melawan bot, kampanye, skenario, dan mode tanpa akhir berjalan offline. Versi iPhone dan iPad tidak punya laga online; semuanya berjalan offline."
+   ],
+   [
+    "Apakah kemajuanku tersimpan?",
+    "Di iPhone dan iPad, kemajuan disimpan di perangkatmu; jika game dihapus, kemajuan ikut hilang dan tidak bisa kami pulihkan. Di Android kamu bisa memindahkannya: buka \"Profil\", salin kode akun, lalu gunakan \"Masuk dengan Kode\" di perangkat baru. Jangan bagikan kode itu; fungsinya seperti kata sandi."
+   ],
+   [
+    "Bagaimana mengubah bahasa atau getaran?",
+    "Keduanya ada di Pengaturan, tombol roda gigi di layar utama."
+   ],
+   [
+    "Bagaimana menghapus dataku?",
+    "Di Android, buka \"Profil\" di dalam game lalu pilih \"Hapus Dataku\". Untuk hal lain, lihat bagian 7 {kebijakan privasi (dalam bahasa Inggris)}."
+   ]
+  ]
+ },
+ "ja": {
+  "dil": "日本語",
+  "ui": [
+   "サポート",
+   "プライバシー",
+   "お問い合わせ",
+   "App StoreとGoogle Playで近日公開",
+   "ホーム",
+   "法的情報",
+   "端末の機種、システムのバージョン、問題の簡単な説明を添えてください。"
+  ],
+  "cevrimdisi": "ボットとの対戦、キャンペーン、シナリオ、エンドレスは、インターネットなしで遊べます。",
+  "yeni": [
+   "0.2.18の新機能",
+   [
+    "7日間かけて増えていくデイリー報酬",
+    "獲得したコインは対戦終了と同時に保存",
+    "12の言語に対応、iPhoneの文字もくっきり"
+   ]
+  ],
+  "sss": [
+   [
+    "遊び方は？",
+    "自分の領地から別の領地へドラッグすると兵を送れます。送る兵の数は画面下で25%、50%、100%から選びます。自分の領地をダブルタップすると、すべての領地を選択できます。"
+   ],
+   [
+    "インターネットなしで遊べますか？",
+    "はい。ボットとの対戦、キャンペーン、シナリオ、エンドレスはオフラインで遊べます。iPhone・iPad版にオンライン対戦はなく、すべてオフラインで動作します。"
+   ],
+   [
+    "進行状況は保存されますか？",
+    "iPhone・iPadでは端末に保存されます。ゲームを削除すると消え、復元はできません。Androidでは別の端末に移せます。プロフィールを開いてアカウントコードをコピーし、新しい端末で「コードでログイン」を使ってください。コードはパスワードと同じ働きをするので、他の人に教えないでください。"
+   ],
+   [
+    "言語や振動を変えるには？",
+    "どちらも設定にあります。ホーム画面の歯車ボタンを押してください。"
+   ],
+   [
+    "データを削除するには？",
+    "Androidでは、ゲーム内でプロフィールを開き「データを削除」を選びます。その他については、{プライバシーポリシー（英語）}の第7項をご覧ください。"
+   ]
+  ]
+ },
+ "ko": {
+  "dil": "한국어",
+  "ui": [
+   "지원",
+   "개인정보",
+   "문의",
+   "App Store와 Google Play에 곧 출시",
+   "홈",
+   "법적 정보",
+   "기기 모델, 시스템 버전, 문제에 대한 간단한 설명을 함께 적어 주세요."
+  ],
+  "cevrimdisi": "봇 대전, 캠페인, 시나리오, 무한 모드를 인터넷 없이 즐길 수 있어요.",
+  "yeni": [
+   "0.2.18의 새로운 점",
+   [
+    "7일 동안 점점 커지는 일일 보상",
+    "획득한 코인은 대전이 끝나는 즉시 저장",
+    "12개 언어 지원, iPhone에서 더 선명한 글자"
+   ]
+  ],
+  "sss": [
+   [
+    "어떻게 플레이하나요?",
+    "내 지역에서 다른 지역으로 드래그하면 병력을 보내요. 아래에서 보낼 양을 25%, 50%, 100% 중에 고르세요. 내 지역을 두 번 탭하면 모든 지역이 선택돼요."
+   ],
+   [
+    "인터넷 없이 할 수 있나요?",
+    "네. 봇 대전, 캠페인, 시나리오, 무한 모드는 오프라인에서 돼요. iPhone 및 iPad 버전에는 온라인 대전이 없고, 모두 오프라인으로 작동해요."
+   ],
+   [
+    "진행 상황이 저장되나요?",
+    "iPhone과 iPad에서는 기기에 저장돼요. 게임을 삭제하면 함께 사라지고 복구할 수 없어요. Android에서는 다른 기기로 옮길 수 있어요. ‘프로필’을 열어 계정 코드를 복사한 뒤 새 기기에서 ‘코드로 로그인’을 사용하세요. 코드는 비밀번호와 같으니 다른 사람에게 알려 주지 마세요."
+   ],
+   [
+    "언어나 진동은 어떻게 바꾸나요?",
+    "둘 다 설정에 있어요. 홈 화면의 톱니바퀴 버튼을 누르세요."
+   ],
+   [
+    "내 데이터는 어떻게 삭제하나요?",
+    "Android에서는 게임의 ‘프로필’을 열고 ‘내 데이터 삭제’를 선택하세요. 그 밖의 내용은 {개인정보 처리방침(영어)} 7항을 참고하세요."
+   ]
+  ]
+ }
+}
